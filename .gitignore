@@ -1,0 +1,53 @@
+# Node.js
+node_modules/
+frontend/node_modules/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Build files
+dist/
+build/
+
+# Local database
+backend/phone_reports.db
+*.db
+
+# Backup folders
+frontend_backup/
+
+# Old duplicate frontend files at project root
+/src/
+/package.json
+/package-lock.json
+/index.html
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Testing
+.pytest_cache/
+.coverage
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary Office files
+~$*.docx
+
+dist/
+backend/backup.txt
